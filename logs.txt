@@ -1,0 +1,48 @@
+
+ 
+
+ a new account is being created
+ account number entered as 5653
+ name entered as Rahul Dudi
+ password entered as *********
+ new account under Rahul Dudi created sucessfully with account number 5653
+ 
+
+ account being acessed
+ account number entered as 5653
+ account number 5653 was found in database
+ password was entered as *********
+ entry successful
+ money is being deposited
+ deposit amount: 1200
+ an amount of 1200 was deposited sucessfully
+ 
+
+ 
+
+ account being acessed
+ account number entered as 1000
+ account number 1000 was found in database
+ password was entered as ***************
+ entry successful
+ money is being deposited
+ deposit amount: 200
+ an amount of 200 was deposited sucessfully
+ 
+
+ account being acessed
+ account number entered as 1000
+ account number 1000 was found in database
+ password was entered as ***************
+ entry successful
+ money is being withdrawn
+ withdrawal amount: 800
+ withdrawal of 800 was successful
+ 
+
+ a new account is being created
+ account number entered as 12312
+ name entered as Ayan Jain
+ password entered as ************
+ new account under Ayan Jain created sucessfully with account number 12312
+ 

@@ -1,0 +1,1 @@
+data = {'9999': ['ayanisnoob', 0, 'Ayan'], '1234567890': ['lshiam', 1000000000, 'Kapil'], '1000': ['bodybuilder1234', 200, 'vishal'], '6767': ['kaddugangop', 98009898, 'saleem ahmed'], '5653': ['toktoktok', 1200, 'Rahul Dudi'], '12312': ['ayan@jain128', 0, 'Ayan Jain']}
